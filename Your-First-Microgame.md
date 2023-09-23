@@ -12,6 +12,8 @@ All code for this project (including individual microgames and their related ass
 
 I recommend [GitHub Desktop](https://desktop.github.com/) as an easy way of managing the project on your local computer. Once you've got it installed, you can simply [click here](x-github-client://openRepo/https://github.com/NEW-CYLANDIA/little-warioware) and GH Desktop will prompt you to start the cloning process.
 
+![clone_project](https://github.com/NEW-CYLANDIA/little-warioware/assets/36773942/47d5b48d-27f1-4023-a6c0-6bfd2ae32ad8)
+
 Once the clone is complete, it's time to open the project!
 
 # Opening The Project
@@ -20,8 +22,16 @@ Once you have successfully installed Godot v3.5.2 and made a local copy of the G
 
 Open Godot and you'll see the Project Manager window. Click the "Import" button and navigate to the `project.godot` file at the root of the repo folder you cloned in the last step. Hit "Open", then "Import & Edit", and you're in!
 
+![import_project](https://github.com/NEW-CYLANDIA/little-warioware/assets/36773942/d8752d1e-cf35-4bf6-ae2d-49856f007171)
+
 # The Example Microgame
 
 The quickest way to get started from here is `Project > Tools > Create New Microgame`. This will copy the included example microgame folder into `res://microgames/my_cool_microgame/`, open `microgame.tscn` (which is the "scene" that will load when your microgame starts), and `metadata.tres` (which contains some important context about your microgame - make sure this is up-to-date before submitting!) in the Inspector panel.
 
+<img width="577" alt="create_new_microgame" src="https://github.com/NEW-CYLANDIA/little-warioware/assets/36773942/1bea0341-332b-474a-b86c-4c48b9e10c32">
+
 The example is a very simple microgame in which the player is asked to press the "action" button a number of times (which increases depending on difficulty level). All of the relevant logic is included in the `my_cool_microgame.gd` script, which has plenty of comments to provide additional context and tips.
+
+Want to try out the microgame? Just click the "Play Scene" button in the top right corner of the editor and it'll loop for as long as you can survive!
+
+![preview_microgame](https://github.com/NEW-CYLANDIA/little-warioware/assets/36773942/22ddacd5-e611-4a6c-a469-8d27cb86410b)
