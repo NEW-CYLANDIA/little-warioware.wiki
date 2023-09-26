@@ -1,6 +1,6 @@
 Hello! Thank you for choosing Little Warioware for all your microgame-creating needs. Whether you're a seasoned dev or a total newbie, I'm hoping that you'll find this guide equally welcoming and easy to follow. If not, let me know so I can fix it!
 
-For the purposes of this guide, I'm going to assume you're somewhat familiar with Nintendo's WarioWare series and the basic concept of a microgame. If you're not, I recommend checking out some [longplay videos on YouTube](https://youtu.be/XLg1zLXTnL0?t=168) or [reading up on the finer details via MarioWiki](https://www.mariowiki.com/Microgame)
+For the purposes of this guide, I'm going to assume you're somewhat familiar with Nintendo's WarioWare series and the basic concept of a microgame. If you're not, I recommend checking out some [longplay videos on YouTube](https://youtu.be/XLg1zLXTnL0?t=168) or [reading up on the finer details via MarioWiki](https://www.mariowiki.com/Microgame).
 
 # Getting Started With Godot
 
